@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi, I'm Fernando Martínez Gómez (`fmargom`) 👋
+# Hi, I'm Fernando 👋
 
 **BSc in Data Science @ Universitat Politècnica de València (UPV)** · **Samsung Innovation Campus AI Graduate** · **Valencia, Spain**
 
@@ -51,7 +51,7 @@ I build end-to-end **Applied AI & NLP systems**, **full-stack data products**, a
 
 | Project | Summary & Highlights | Tech Stack |
 |---|---|---|
-| **[InvestigaES (`investiga-es`) — Research Group Advisor](https://github.com/fmargom/investiga-es)** · [Live App](https://gpr-plum.vercel.app) | End-to-end full-stack web app & AI advisor helping students discover research groups across **10 Spanish universities**. Features hybrid keyword + semantic search (`pgvector`), explainable match scores, interactive maps, and automated ETL pipelines integrating OpenAlex, CORDIS, and AEI/BDNS. | `Next.js 15` `TypeScript` `FastAPI` `PostgreSQL (pgvector)` `Gemini` `Docker` |
+| **[InvestigaES — Research Group Advisor](https://github.com/fmargom/investiga-es)** · [Live App](https://gpr-plum.vercel.app) | End-to-end full-stack web app & AI advisor helping students discover research groups across **10 Spanish universities**. Features hybrid keyword + semantic search (`pgvector`), explainable match scores, interactive maps, and automated ETL pipelines integrating OpenAlex, CORDIS, and AEI/BDNS. | `Next.js 15` `TypeScript` `FastAPI` `PostgreSQL (pgvector)` `Gemini` `Docker` |
 | **[Fitplanner — Fitness & Nutrition Web App](https://github.com/fmargom/Proyecto_fitplanner)** | Interactive **Streamlit** application combining automated web scraping (Decathlon equipment deals), REST API consumption (Spoonacular calorie-based meal planning), and personalized workout routine filtering. | `Python` `Streamlit` `Web Scraping` `REST APIs` |
 
 ---
