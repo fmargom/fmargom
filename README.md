@@ -28,6 +28,15 @@ I build end-to-end **Applied AI & NLP systems**, **full-stack data products**, a
 
 > A curated selection of my work, organized by domain so you can quickly explore what I build.
 
+### 📊 Data Science, Analytics & Predictive Modeling
+
+| Project | Summary & Highlights | Tech Stack |
+|---|---|---|
+| **[Valencia Traffic Analysis (2019–2024)](https://github.com/fmargom/TRAFFIC-ANALYISIS-VALENCIA)** | Large-scale urban mobility analysis across **1,129 electromagnetic traffic loops** (5-minute granularity) provided by ETRA & Valencia City Council, characterizing temporal patterns and segmenting road types. *(Best project grade in the Data Science cohort: **9.9/10**)* | `R` `Python` `FactoMineR` `ggplot2` `Clustering` `Time Series` |
+| **[Ames Housing Price Prediction](https://github.com/fmargom/samsung_ml_supervised)** | Supervised regression pipeline for the Kaggle *House Prices* dataset (80 features) built for the **Samsung Innovation Campus AI Diploma**. Includes thorough data cleaning, log transformations, feature engineering, outlier handling, and model comparison (Linear Regression, PLS, XGBoost) evaluated by RMSE. | `Python` `XGBoost` `Scikit-learn` `PLS` `Feature Engineering` |
+
+---
+
 ### 🧠 Applied AI, NLP & Multimodal Machine Learning
 
 | Project | Summary & Highlights | Tech Stack |
@@ -44,15 +53,6 @@ I build end-to-end **Applied AI & NLP systems**, **full-stack data products**, a
 |---|---|---|
 | **[InvestigaES (`gpr`) — Research Group Advisor](https://github.com/fmargom/gpr)** · [Live App](https://gpr-plum.vercel.app) | End-to-end full-stack web app & AI advisor helping students discover research groups across **10 Spanish universities**. Features hybrid keyword + semantic search (`pgvector`), explainable match scores, interactive maps, and automated ETL pipelines integrating OpenAlex, CORDIS, and AEI/BDNS. | `Next.js 15` `TypeScript` `FastAPI` `PostgreSQL (pgvector)` `Gemini` `Docker` |
 | **[Fitplanner — Fitness & Nutrition Web App](https://github.com/fmargom/Proyecto_fitplanner)** | Interactive **Streamlit** application combining automated web scraping (Decathlon equipment deals), REST API consumption (Spoonacular calorie-based meal planning), and personalized workout routine filtering. | `Python` `Streamlit` `Web Scraping` `REST APIs` |
-
----
-
-### 📊 Data Science, Analytics & Predictive Modeling
-
-| Project | Summary & Highlights | Tech Stack |
-|---|---|---|
-| **[Valencia Traffic Analysis (2019–2024)](https://github.com/fmargom/TRAFFIC-ANALYISIS-VALENCIA)** | Large-scale urban mobility analysis across **1,129 electromagnetic traffic loops** (5-minute granularity) provided by ETRA & Valencia City Council, characterizing temporal patterns and segmenting road types. *(Best project grade in the Data Science cohort: **9.9/10**)* | `R` `Python` `FactoMineR` `ggplot2` `Clustering` `Time Series` |
-| **[Ames Housing Price Prediction](https://github.com/fmargom/samsung_ml_supervised)** | Supervised regression pipeline for the Kaggle *House Prices* dataset (80 features) built for the **Samsung Innovation Campus AI Diploma**. Includes thorough data cleaning, log transformations, feature engineering, outlier handling, and model comparison (Linear Regression, PLS, XGBoost) evaluated by RMSE. | `Python` `XGBoost` `Scikit-learn` `PLS` `Feature Engineering` |
 
 ---
 
