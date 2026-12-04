@@ -53,11 +53,3 @@ I build end-to-end **Applied AI & NLP systems**, **full-stack data products**, a
 |---|---|---|
 | **[InvestigaES — Research Group Advisor](https://github.com/fmargom/investiga-es)** · [Live App](https://gpr-plum.vercel.app) | End-to-end full-stack web app & AI advisor helping students discover research groups across **10 Spanish universities**. Features hybrid keyword + semantic search (`pgvector`), explainable match scores, interactive maps, and automated ETL pipelines integrating OpenAlex, CORDIS, and AEI/BDNS. | `Next.js 15` `TypeScript` `FastAPI` `PostgreSQL (pgvector)` `Gemini` `Docker` |
 | **[Fitplanner — Fitness & Nutrition Web App](https://github.com/fmargom/Proyecto_fitplanner)** | Interactive **Streamlit** application combining automated web scraping (Decathlon equipment deals), REST API consumption (Spoonacular calorie-based meal planning), and personalized workout routine filtering. | `Python` `Streamlit` `Web Scraping` `REST APIs` |
-
----
-
-<div align="center">
-
-*Always open to connecting with recruiters, researchers, and engineers — feel free to reach out via [LinkedIn](https://www.linkedin.com/in/fmargom/) or [Email](mailto:fermago2005@gmail.com).*
-
-</div>
