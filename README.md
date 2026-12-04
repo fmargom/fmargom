@@ -2,7 +2,7 @@
 
 # Hi, I'm Fernando 👋
 
-**BSc in Data Science @ Universitat Politècnica de València (UPV)** · **Samsung Innovation Campus AI Graduate** · **Valencia, Spain**
+**BSc in Data Science @ Universitat Politècnica de València (UPV)** 
 
 I build end-to-end **Applied AI & NLP systems**, **full-stack data products**, and **large-scale analytical pipelines** — taking projects from raw data collection and modeling to production web applications.
 
