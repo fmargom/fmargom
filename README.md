@@ -18,9 +18,9 @@ I build end-to-end **Applied AI & NLP systems**, **full-stack data products**, a
 
 | Domain | Technologies & Tools |
 |---|---|
-| **Languages** | `Python` · `R` · `TypeScript` · `SQL` · `Go` |
-| **AI, NLP & ML** | `PyTorch` · `Transformers` · `Scikit-learn` · `XGBoost` · `Google Gemini` · `Ollama` · `Whisper` |
-| **Software & Data Eng.** | `Next.js` · `React` · `FastAPI` · `PostgreSQL` · `Supabase` · `Neo4j` · `Docker` · `GitHub Actions` |
+| **Languages** | `Python`   `R`  `TypeScript`   `SQL`   `Go` |
+| **AI, NLP & ML** | `PyTorch`   `Transformers`   `Scikit-learn`   `XGBoost`   `Google Gemini`   `Ollama`   `Whisper` |
+| **Software & Data Eng.** | `Next.js`   `React`   `FastAPI`   `PostgreSQL`   `Supabase`   `Neo4j`   `Docker`   `GitHub Actions` |
 
 ---
 
